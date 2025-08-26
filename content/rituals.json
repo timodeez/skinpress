@@ -1,0 +1,52 @@
+{
+  "rituals": [
+    {
+      "slug": "detox",
+      "name": "Detox",
+      "duration": "45m",
+      "steps": [
+        "Analyze",
+        "Deep cleanse",
+        "Exfoliating tonic",
+        "Targeted massage",
+        "Steam finish"
+      ]
+    },
+    {
+      "slug": "hydration",
+      "name": "Hydration",
+      "duration": "60m",
+      "steps": [
+        "Analyze",
+        "Cleanse",
+        "Hydration mask + steam",
+        "Extended massage",
+        "Tonic finish"
+      ]
+    },
+    {
+      "slug": "growth",
+      "name": "Growth",
+      "duration": "75m",
+      "steps": [
+        "Analyze",
+        "Cleanse + exfoliant",
+        "Stimulation techniques",
+        "LED scalp light (opt.)",
+        "Tonic finish"
+      ]
+    },
+    {
+      "slug": "ritual-plus",
+      "name": "Ritual+",
+      "duration": "90m",
+      "steps": [
+        "Scalp imaging analysis",
+        "Cleanse + exfoliation",
+        "Extended massage",
+        "Target treatment",
+        "Finish & plan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "services": [
+    {
+      "slug": "botox",
+      "title": "Botox / Dysport",
+      "summary": "Soften lines for a smoother, refreshed look.",
+      "duration": "30\u201345m",
+      "fromPrice": "$12/unit",
+      "category": "injectables",
+      "benefits": [
+        "Softens dynamic wrinkles",
+        "Quick appointment",
+        "Subtle, natural results"
+      ],
+      "risks": [
+        "Not for pregnancy/breastfeeding",
+        "Bruising, tenderness possible"
+      ],
+      "prep": [
+        "Avoid alcohol and blood thinners 24h prior if possible"
+      ],
+      "aftercare": [
+        "Stay upright 4h",
+        "Avoid heavy exercise same day"
+      ],
+      "faq": [
+        {
+          "q": "How soon will I see results?",
+          "a": "Typically within 3\u20137 days, with full effect at 2 weeks."
+        }
+      ]
+    },
+    {
+      "slug": "filler",
+      "title": "Dermal Filler",
+      "summary": "Restore volume and enhance contours with hyaluronic acid fillers.",
+      "duration": "45\u201360m",
+      "fromPrice": "$650+",
+      "category": "injectables",
+      "benefits": [
+        "Immediate volumizing",
+        "Customizable outcomes"
+      ],
+      "risks": [
+        "Swelling/bruising",
+        "Vascular risk (rare); provider screening required"
+      ],
+      "prep": [
+        "Discuss medications; avoid alcohol day-of"
+      ],
+      "aftercare": [
+        "Ice intermittently",
+        "Avoid pressure/massage unless directed"
+      ],
+      "faq": [
+        {
+          "q": "How long do fillers last?",
+          "a": "Most HA fillers last 6\u201312 months depending on area and product."
+        }
+      ]
+    },
+    {
+      "slug": "microneedling",
+      "title": "Microneedling",
+      "summary": "Stimulate collagen for texture and tone improvement.",
+      "duration": "45\u201360m",
+      "fromPrice": "$299",
+      "category": "skin",
+      "benefits": [
+        "Improves texture",
+        "Minimizes pores and scars over time"
+      ],
+      "risks": [
+        "Temporary redness/flaking",
+        "Sun sensitivity post-treatment"
+      ],
+      "prep": [
+        "Pause retinoids 3\u20135 days prior"
+      ],
+      "aftercare": [
+        "Hydrate, SPF daily",
+        "Avoid active acids for 3\u20135 days"
+      ],
+      "faq": [
+        {
+          "q": "Downtime?",
+          "a": "Mild redness 24\u201348h for most clients."
+        }
+      ]
+    },
+    {
+      "slug": "laser-hair-removal",
+      "title": "Laser Hair Removal",
+      "summary": "Reduce unwanted hair for smoother skin.",
+      "duration": "15\u201360m",
+      "fromPrice": "$99",
+      "category": "laser",
+      "benefits": [
+        "Long-term reduction",
+        "Fast sessions"
+      ],
+      "risks": [
+        "Temporary redness",
+        "Not suited for all hair colors"
+      ],
+      "prep": [
+        "Shave 24h prior",
+        "Avoid tanning"
+      ],
+      "aftercare": [
+        "Cool compress if needed",
+        "SPF on exposed areas"
+      ],
+      "faq": [
+        {
+          "q": "How many sessions?",
+          "a": "Typically 6\u20138 sessions spaced 4\u20136 weeks apart."
+        }
+      ]
+    },
+    {
+      "slug": "signature-facial",
+      "title": "Signature Facial",
+      "summary": "Custom cleanse, exfoliation, mask, and massage for glow.",
+      "duration": "60m",
+      "fromPrice": "$129",
+      "category": "skin",
+      "benefits": [
+        "Instant glow",
+        "Relaxing ritual"
+      ],
+      "risks": [
+        "Minor sensitivity possible"
+      ],
+      "prep": [
+        "Arrive makeup-free if possible"
+      ],
+      "aftercare": [
+        "Hydrate well",
+        "Use SPF"
+      ],
+      "faq": [
+        {
+          "q": "How often?",
+          "a": "Monthly facials help maintain results."
+        }
+      ]
+    },
+    {
+      "slug": "iv-therapy",
+      "title": "IV Therapy / B12",
+      "summary": "Hydration and vitamin support tailored to you.",
+      "duration": "45\u201360m",
+      "fromPrice": "$129",
+      "category": "wellness",
+      "benefits": [
+        "Rapid hydration",
+        "Supports energy"
+      ],
+      "risks": [
+        "Bruising at IV site",
+        "Not for certain medical conditions"
+      ],
+      "prep": [
+        "Eat a light meal before arrival"
+      ],
+      "aftercare": [
+        "Hydrate",
+        "Monitor site for tenderness"
+      ],
+      "faq": [
+        {
+          "q": "Is it safe?",
+          "a": "Performed by licensed providers with screening."
+        }
+      ]
+    }
+  ]
+}

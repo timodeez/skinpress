@@ -1,0 +1,42 @@
+{
+  "providers": [
+    {
+      "name": "Jamie Park, NP",
+      "credentials": "Nurse Practitioner, Medical Aesthetics",
+      "specialties": [
+        "Injectables",
+        "Laser",
+        "Skincare"
+      ],
+      "languages": [
+        "English",
+        "Korean"
+      ]
+    },
+    {
+      "name": "Ava Nguyen, RN",
+      "credentials": "Registered Nurse, Aesthetics",
+      "specialties": [
+        "Facials",
+        "Microneedling",
+        "Peels"
+      ],
+      "languages": [
+        "English",
+        "Vietnamese"
+      ]
+    },
+    {
+      "name": "Sora Kim",
+      "credentials": "Head Spa Specialist",
+      "specialties": [
+        "Head Spa Rituals",
+        "Scalp Analysis"
+      ],
+      "languages": [
+        "English",
+        "Korean"
+      ]
+    }
+  ]
+}

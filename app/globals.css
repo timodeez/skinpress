@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  @apply bg-chalk text-ink;
+}
+
+.container {
+  @apply max-w-[1200px] mx-auto px-4;
+}
+
+/* Simple focus styles */
+:focus-visible {
+  outline: 2px solid theme('colors.sage');
+  outline-offset: 2px;
+}
+
+/* Announcement bar */
+.announcement {
+  @apply w-full bg-stone text-ink text-sm py-2 text-center;
+}
